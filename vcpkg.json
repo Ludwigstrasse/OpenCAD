@@ -1,0 +1,8 @@
+{
+  "name": "opencad",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "jsoncpp",
+    "boost-uuid"
+  ]
+}

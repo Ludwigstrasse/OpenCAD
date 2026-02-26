@@ -1,0 +1,25 @@
+# Build
+build/
+out/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.user.*
+*.suo
+*.vcxproj*
+*.filters
+
+# Qt
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# OS
+.DS_Store
+Thumbs.db

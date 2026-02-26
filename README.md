@@ -1,33 +1,21 @@
-### OpenCAD
-* The open project aims to realize the function of all 2D &amp; 3D application for industry area;                                    
-* Developing tools: VS2015 + Qt + OPENGL;
+# OpenCAD (Refactored)
 
-### Map of Story(to be coming)
-* The basic ability of stl editing;
-* The basic ability of GCode generation;
-* The basic ability of auto-layout of materials;
-* The basic ablity of integrating with machines;
+This is a refactored, CMake-managed codebase.
 
-### How do I get set up? ###
+## Build (Qt5 or Qt6)
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+```bash
+cmake -S . -B build
+cmake --build build -j
+```
 
-### Contribution guidelines ###
+Outputs:
+- `bin/OpenCAD` (Studio – new feature/history/VCS prototype UI)
+- `bin/OpenCADCam` (Legacy CAM app ported from original source)
 
-* Writing tests
-* Code review
-* Other guidelines
+## Notes
 
-### Who do I talk to? ###
+- The VCS repository is stored in `<working-dir>/.opencad/` and supports commit/log/diff/checkout at document level.
+- Current storage format is JSON; it is intentionally a stepping stone toward a real `.ocad` container format.
 
-* Repo owner or admin  
-  Owner:xuxu
-* Other community or team contact  
-  hananiahhsu@live.cn
-
-
+See `docs/ARCHITECTURE.md` for the refactor blueprint.
